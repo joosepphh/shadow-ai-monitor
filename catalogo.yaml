@@ -1,0 +1,7 @@
+herramientas:
+  - {dominio: chatgpt.com,            nombre: ChatGPT,        categoria: chatbot,  riesgo: no_autorizada}
+  - {dominio: claude.ai,              nombre: Claude,         categoria: chatbot,  riesgo: no_autorizada}
+  - {dominio: gemini.google.com,      nombre: Gemini,         categoria: chatbot,  riesgo: no_autorizada}
+  - {dominio: copilot.microsoft.com,  nombre: Copilot,        categoria: chatbot,  riesgo: permitida}
+  - {dominio: github.com,             nombre: GitHub Copilot, categoria: codigo,   riesgo: permitida}
+  - {dominio: midjourney.com,         nombre: Midjourney,     categoria: imagenes, riesgo: no_autorizada}
