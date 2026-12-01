@@ -29,8 +29,15 @@ def analizar(texto):
             "sensible": bool(reglas) or ctx.get("sensible", False)}
 
 def resumen_admin(total_alertas, herramientas_no_aut, usuarios):
-    prompt = f"""Redacta en español sencillo, en máximo 5 líneas, un resumen para el administrador de TI.
-Datos: {total_alertas} alertas; herramientas de IA no autorizadas: {herramientas_no_aut};
-usuarios involucrados: {usuarios}.
-Indica qué pasó y qué debería hacer."""
+    prompt = f"""Eres un asistente de ciberseguridad interno de una empresa. Esta empresa ya
+informó a sus empleados que su uso de herramientas de IA en equipos corporativos es
+monitoreado por política de seguridad (shadow AI). Tu tarea es redactar, en español
+sencillo y en máximo 5 líneas, un reporte interno de rutina para el administrador de TI,
+basado en estos datos ya recolectados:
+
+- Total de alertas: {total_alertas}
+- Herramientas de IA no autorizadas detectadas: {herramientas_no_aut}
+- Usuarios involucrados (identificadores anónimos, no nombres reales): {usuarios}
+
+Describe qué pasó y qué acción de seguimiento debería tomar el administrador."""
     return preguntar(prompt, como_json=False)

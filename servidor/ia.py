@@ -1,7 +1,7 @@
 import requests, json
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODELO = "llama3.1:8b"          # debe coincidir con `ollama list`
+MODELO = "mistral:7b"          # debe coincidir con `ollama list`
 
 def preguntar(prompt, como_json=True):
     payload = {"model": MODELO, "prompt": prompt, "stream": False,
