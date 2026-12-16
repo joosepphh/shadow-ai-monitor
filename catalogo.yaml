@@ -5,3 +5,4 @@ herramientas:
   - {dominio: copilot.microsoft.com,  nombre: Copilot,        categoria: chatbot,  riesgo: permitida}
   - {dominio: github.com,             nombre: GitHub Copilot, categoria: codigo,   riesgo: permitida}
   - {dominio: midjourney.com,         nombre: Midjourney,     categoria: imagenes, riesgo: no_autorizada}
+  - {dominio: deepseek.com,           nombre: DeepSeek,       categoria: chatbot,  riesgo: permitida}
